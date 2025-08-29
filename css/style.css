@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+*::selection {
+    background-color:#FEC260;
+    color: #352E28;
+}
+body{
+    background-color: #F7ECDE;
+}
+.layer{
+    background-color: #0000006b;
+    width: 100%;
+    min-height: 100%;
+    position: fixed !important;
+}
+h1{
+    font-family: Pacifico, cursive;
+    font-weight: 500;
+    color: #352e28;
+    font-size: 50px;
+    line-height: 60px;
+    top: 0;
+}
+.invalid{
+    width:500px;
+    height: 265px;
+}
+.circle{
+    width: 20px;
+    height: 20px;
+}
+.invalid p{
+    font-family: "Bree Serif", serif;
+    font-weight: 400;
+    color: #352e28;
+    font-size: 21px;
+    line-height: 27px;
+}
+.invalid button i{
+    font-family: "Font Awesome 6 Free";
+    font-weight: bold900;
+    color: #212529;
+    font-size: 21px;
+    line-height: 28px;
+}
+.invalid ul li{
+    font-family: "PT Sans Caption", sans-serif;
+    font-weight: 400;
+    color: #212529;
+    font-size: 18px;
+    line-height: 27px;
+    list-style: none;
+}
+.inputs input:focus{
+    border-color: #D99C39;
+    box-shadow: 0 0 0 3.2px #FADEB4;
+}
+.Bookmark::after {
+    content: " ";
+    position: absolute;
+    width: 100%;
+    bottom:  10px;
+    height:15%;
+    z-index: -1;
+    transition: 0.5s;
+    background-color:#fec160;
+}
+.Bookmark:hover::after{
+    height: 33%;
+}
+label{
+    font-family: "PT Sans Caption", sans-serif;
+    font-weight: 600;
+    color: #212529;
+    font-size: 16px;
+    line-height: 24px;
+}
+.inputs{
+    border-top: dotted 2px ;
+    border-bottom: dotted 2px ;
+}
+.inputs h2{
+    font-family: Righteous, cursive;
+    font-weight: 500;
+    color: #212529;
+    font-size: 25px;
+    line-height: 30px;
+    background: linear-gradient(90deg,#35904f ,#feee0c );
+    background-clip:text;
+    color: transparent;
+}
+
+.submit{
+    background-color: #D1512D;
+    padding: 6px 0;
+}
+.submit:hover{
+    background-color:#BB4120 ;
+}
+
+.visit{
+    background-color: #9EB23B;
+    width: 86px;
+    border: none;
+}
+.visit:hover{
+    background-color:#8A9E23;
+}
+.delete{
+    background-color: #EB1D36;
+    width: 92px;
+    border: none;
+}
+.delete:hover{
+    background-color:#D30820;
+}
